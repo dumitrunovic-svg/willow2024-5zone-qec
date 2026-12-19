@@ -1,0 +1,7 @@
+distance,basis,orientation,rounds,decoder,model,shots,n_errors,ler,ler_per_cycle,decode_seconds,note
+7,X,q6_7,10,tesseract-5z-univ,-,50000,761,0.01522,0.0015432593706455333,14816.099125135224,"universal 4-param 5-zone shrinkage (0-RL, full 50k)"
+7,X,q6_7,13,tesseract-5z-univ,-,50000,1045,0.0209,0.0016395657228971405,21967.83112665762,"universal 4-param 5-zone shrinkage (0-RL, full 50k)"
+7,X,q6_7,30,tesseract-5z-univ,-,50000,2744,0.05488,0.0019339865179374138,76108.07529181518,"universal 4-param 5-zone shrinkage (0-RL, full 50k)"
+7,Z,q6_7,10,tesseract-5z-univ,-,50000,582,0.01164,0.0011763769439330218,15422.990750947502,"universal 4-param 5-zone shrinkage (0-RL, full 50k)"
+7,Z,q6_7,13,tesseract-5z-univ,-,50000,806,0.01612,0.0012588417422523257,23066.77727595532,"universal 4-param 5-zone shrinkage (0-RL, full 50k)"
+7,Z,q6_7,30,tesseract-5z-univ,-,50000,2354,0.04708,0.0016454962032287912,76558.53759811245,"universal 4-param 5-zone shrinkage (0-RL, full 50k)"

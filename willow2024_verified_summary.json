@@ -1,0 +1,137 @@
+{
+  "paper": "Zero-RL Unsupervised Five-Zone Calibration for Hypergraph Surface-Code Decoding on Google Willow (4.2M Shots)",
+  "author": "Dumitru Novic",
+  "doi": "10.5281/zenodo.25427797",
+  "dataset": "Google Quantum AI Willow 2024 (Nature 2025, 84 configs x 50,000 shots = 4,200,000 real shots)",
+  "frozen_universal_parameters": {
+    "alpha_1d": 0.6,
+    "alpha_edge": 0.85,
+    "alpha_hyperedge": 0.88,
+    "missing_log_shift": -0.5,
+    "delta": 0.0,
+    "beta": 0.0,
+    "temperature": 1.0
+  },
+  "decoder": "TesseractDecoder(beam_climbing=True, det_beam=20) \u2014 zero decoder modification, zero Google RL",
+  "protocol_a_disjoint_50k": {
+    "d3": {
+      "shots": 2700000,
+      "ours_ler_e3": 7.1685,
+      "google_harmony_rl_e3": 7.1468,
+      "delta_pct": 0.3,
+      "wins": 72182,
+      "losses": 71477,
+      "net": 705,
+      "mcnemar_p": 0.0633,
+      "configs_won": "20/54"
+    },
+    "d5": {
+      "shots": 1200000,
+      "ours_ler_e3": 3.4217,
+      "google_harmony_rl_e3": 3.4964,
+      "delta_pct": -2.14,
+      "wins": 19888,
+      "losses": 17766,
+      "net": 2122,
+      "mcnemar_p": 7.99e-28,
+      "configs_won": "16/24"
+    },
+    "d7": {
+      "shots": 300000,
+      "ours_ler_e3": 1.5329,
+      "google_harmony_rl_e3": 1.6188,
+      "delta_pct": -5.3,
+      "wins": 3002,
+      "losses": 2434,
+      "net": 568,
+      "mcnemar_p": 1.39e-14,
+      "configs_won": "5/6"
+    }
+  },
+  "protocol_b_online_unsupervised_50k": {
+    "d3": {
+      "shots": 2700000,
+      "ours_ler_e3": 7.1084,
+      "google_harmony_rl_e3": 7.1468,
+      "delta_pct": -0.54,
+      "wins": 74336,
+      "losses": 71215,
+      "net": 3121,
+      "mcnemar_p": 2.88e-16,
+      "configs_won": "30/54"
+    }
+  },
+  "error_suppression_lambda": {
+    "google_mwpm_rl": {
+      "lambda_3_5": 1.911,
+      "lambda_5_7": 2.022,
+      "geom_mean_3_7": 1.966
+    },
+    "google_harmony_rl": {
+      "lambda_3_5": 2.044,
+      "lambda_5_7": 2.16,
+      "geom_mean_3_7": 2.101
+    },
+    "ours_5zone_0rl": {
+      "lambda_3_5": 2.095,
+      "lambda_5_7": 2.232,
+      "geom_mean_3_7": 2.163
+    }
+  },
+  "flagship_d7_configs_50k": [
+    {
+      "config": "d7 X q6_7 r=10",
+      "ours_e3": 1.5433,
+      "ours_err": 761,
+      "goog_rl_e3": 1.5391,
+      "goog_rl_err": 759,
+      "delta_pct": 0.27,
+      "net": -2
+    },
+    {
+      "config": "d7 X q6_7 r=13",
+      "ours_e3": 1.6396,
+      "ours_err": 1045,
+      "goog_rl_e3": 1.7277,
+      "goog_rl_err": 1100,
+      "delta_pct": -5.1,
+      "net": 55
+    },
+    {
+      "config": "d7 X q6_7 r=30",
+      "ours_e3": 1.934,
+      "ours_err": 2744,
+      "goog_rl_e3": 2.0763,
+      "goog_rl_err": 2934,
+      "delta_pct": -6.85,
+      "net": 190
+    },
+    {
+      "config": "d7 Z q6_7 r=10",
+      "ours_e3": 1.1764,
+      "ours_err": 582,
+      "goog_rl_e3": 1.2397,
+      "goog_rl_err": 613,
+      "delta_pct": -5.11,
+      "net": 31
+    },
+    {
+      "config": "d7 Z q6_7 r=13",
+      "ours_e3": 1.2588,
+      "ours_err": 806,
+      "goog_rl_e3": 1.2747,
+      "goog_rl_err": 816,
+      "delta_pct": -1.25,
+      "net": 10
+    },
+    {
+      "config": "d7 Z q6_7 r=30",
+      "ours_e3": 1.6455,
+      "ours_err": 2354,
+      "goog_rl_e3": 1.8551,
+      "goog_rl_err": 2638,
+      "delta_pct": -11.3,
+      "net": 284
+    }
+  ]
+}
